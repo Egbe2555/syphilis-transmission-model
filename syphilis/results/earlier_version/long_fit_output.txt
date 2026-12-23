@@ -1,0 +1,58 @@
+FIT TO 1997-2020 (48 counts)
+version | estimated numbers | mean abs % error | tau | R0 range
+constant  without late latent | 4 | 16.5 | 2.13 to 2.13 | 1.024 to 1.024
+constant  with late latent | 4 | 16.5 | 0.41 to 0.41 | 1.035 to 1.035
+beta 3 without late latent | 12 | 6.6 | 2.10 to 2.10 | 0.971 to 1.064
+beta 3 with late latent | 12 | 6.6 | 0.38 to 0.38 | 0.957 to 1.095
+beta 5 without late latent | 9 | 6.8 | 2.10 to 2.10 | 0.976 to 1.059
+beta 5 with late latent | 9 | 6.8 | 0.38 to 0.38 | 0.964 to 1.088
+beta 8 without late latent | 7 | 8.2 | 2.10 to 2.10 | 0.962 to 1.046
+beta 8 with late latent | 7 | 8.2 | 0.37 to 0.37 | 0.944 to 1.068
+tau 3 without late latent | 12 | 7.7 | 1.95 to 2.32 | 0.976 to 1.060
+tau 3 with late latent | 12 | 7.6 | 0.32 to 0.57 | 0.966 to 1.055
+tau 5 without late latent | 9 | 7.8 | 1.95 to 2.29 | 0.982 to 1.060
+tau 5 with late latent | 9 | 8.1 | 0.35 to 0.63 | 0.955 to 1.055
+tau 8 without late latent | 7 | 9.1 | 2.00 to 2.31 | 0.976 to 1.046
+tau 8 with late latent | 7 | 8.6 | 0.30 to 0.49 | 0.987 to 1.055
+
+THREE-YEAR FORECASTS. version = rate that changes, years between bends, fade
+Columns 1-3: 14 earlier forecasts. Columns 4-6: 2021-2023, already seen.
+              mean  median   max   pct   mae_ps   mae_el
+version                                                 
+beta 3 0.5    15.1    13.7  43.4  13.1  10395.6   4180.7
+beta 8 0.5    19.7    17.6  37.8  10.5   3866.4   7531.0
+beta 5 0.5    20.0    19.5  34.0  19.6  13999.3   7613.9
+beta 3 0      20.8    17.6  62.0  11.1   8793.8   3509.7
+beta 8 0      22.4    18.1  50.4  17.7   7537.0  11596.7
+beta 5 0      25.3    23.5  48.1  18.8  13544.9   7265.5
+constant 0 0  25.4    28.5  33.7  23.3  15030.3  10649.9
+
+% error by last fitted year
+ version  beta 3 0  beta 3 0.5  beta 5 0  beta 5 0.5  beta 8 0  beta 8 0.5  constant 0 0
+last                                                                                   
+2004         16.5        16.7      16.7        17.1      16.7        17.0          26.1
+2005         13.8        14.2      14.0        14.3      14.0        14.3          30.9
+2006         14.2        13.2      12.6        13.0      12.6        13.0          32.9
+2007         38.7        23.8      24.6        15.1      24.7        15.1          28.8
+2008         62.0        43.4      48.1        34.0      48.6        34.3          18.7
+2009         22.1        16.9      38.1        28.7      50.4        37.8          12.0
+2010         18.0        16.5      11.2        11.3      30.6        22.9          12.0
+2011         28.3        26.3      22.9        22.0       8.4        10.2          16.0
+2012          8.2        11.9      30.3        29.4      16.8        18.2          22.5
+2013         20.4         7.3      24.2        25.4      25.5        26.6          28.3
+2014         20.1         6.1       9.5        14.7      28.3        29.7          32.7
+2015         17.2         5.3      18.6         6.2      19.4        22.4          33.7
+2016          7.0         1.8      41.3        23.3       3.3         9.1          32.3
+2017          4.7         8.0      42.1        25.3      14.5         5.5          29.0
+2018          6.3         8.5      22.9        13.2      24.3        14.0          27.5
+2019          7.9        10.8       6.0         8.9      23.5        13.5          26.6
+2020         11.1        13.1      18.8        19.6      17.7        10.5          23.3
+
+CHOSEN: beta 3 0.5 
+R0 by year from 1997: [0.988 0.979 0.971 0.982 0.993 1.004 1.016 1.028 1.039 1.034 1.029 1.024
+ 1.018 1.012 1.006 1.025 1.044 1.064 1.053 1.042 1.031 1.027 1.023 1.018] 
+tau: 2.104
+Primary/secondary forecast [43309 45088 46206] lowest [38377 33692 31867] highest [56985 68776 83335] reported [53767 59016 53007]
+Early latent forecast [47821 50176 51777] lowest [35704 32521 28711] highest [50575 62830 77130] reported [51830 56913 53573]
+
+Shortcut check, largest % difference from the full equations: 0.57

@@ -1,0 +1,15 @@
+year,stage,cases,rate_per_100000,cdc_population_denominator,data_status
+2018,Primary and secondary,35063,10.7,326687501,final
+2019,Primary and secondary,38992,11.9,328239523,final
+2020,Primary and secondary,41655,12.6,331449281,final
+2021,Primary and secondary,53767,16.2,331893745,final
+2022,Primary and secondary,59016,17.7,333287557,final
+2023,Primary and secondary,53007,15.8,334914895,final
+2024,Primary and secondary,41496,12.2,340110988,provisional
+2018,"Early non-primary, non-secondary",38539,11.8,326687501,final
+2019,"Early non-primary, non-secondary",41655,12.7,328239523,final
+2020,"Early non-primary, non-secondary",43145,13.0,331449281,final
+2021,"Early non-primary, non-secondary",51830,15.6,331893745,final
+2022,"Early non-primary, non-secondary",56913,17.1,333287557,final
+2023,"Early non-primary, non-secondary",53573,16.0,334914895,final
+2024,"Early non-primary, non-secondary",47539,14.0,340110988,provisional

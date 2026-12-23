@@ -1,0 +1,21 @@
+STEP 2 CHECK: mean absolute % error at each trial tau
+tau | primary/secondary only | both, without late latent | both, with late latent
+0.25  0.89   48.72   3.78
+0.5   0.89   42.46   1.26
+1     0.89   27.99   8.11
+2     0.89   3.21   17.42
+4     0.89   19.17   25.70
+
+STEP 3 CHECK: solver against hand calculation
+
+without late latent: beta 4.668, tau 2.181, R0 1.0223
+Largest change in total population: 3.6e-07 of 326687501
+Smallest group at any time: 2799
+No transmission, primary/secondary cases ever counted: 9898.07 by hand: 9898.07
+Growth rate per year at year 5: 0.0765 by hand: 0.0765
+
+with late latent: beta 2.941, tau 0.460, R0 1.0336
+Largest change in total population: 3.6e-07 of 326687501
+Smallest group at any time: 2799
+No transmission, primary/secondary cases ever counted: 14451.87 by hand: 14451.87
+Growth rate per year at year 5: 0.0718 by hand: 0.0717

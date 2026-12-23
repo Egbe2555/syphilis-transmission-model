@@ -1,0 +1,20 @@
+
+Primary and secondary
+Reported [2021, 2022, 2023]: [53767 59016 53007]
+Model without late latent: [44859 48429 52280]  error [ -8908 -10587   -727]  MAE 6741  mean abs % error 12.0
+   95% range from refits: ['41510-47537', '43405-53123', '45404-59362']
+Model with late latent: [44769 48175 51759]  error [ -8998 -10841  -1248]  MAE 7029  mean abs % error 12.5
+   95% range from refits: ['41786-47342', '43489-52325', '45294-57624']
+Same as 2020: [41655 41655 41655]  error [-12112 -17361 -11352]  MAE 13608  mean abs % error 24.5
+Same growth as 2018-2020: [45402 49486 53938]  error [-8365 -9530   931]  MAE 6275  mean abs % error 11.2
+
+Early non-primary, non-secondary
+Reported [2021, 2022, 2023]: [51830 56913 53573]
+Model without late latent: [47401 51172 55243]  error [-4429 -5741  1670]  MAE 3946  mean abs % error 7.2
+   95% range from refits: ['44664-49607', '46580-55122', '48875-61256']
+Model with late latent: [47339 50972 54802]  error [-4491 -5941  1229]  MAE 3887  mean abs % error 7.1
+   95% range from refits: ['45063-50267', '47342-55236', '49384-61141']
+Same as 2020: [43145 43145 43145]  error [ -8685 -13768 -10428]  MAE 10960  mean abs % error 20.1
+Same growth as 2018-2020: [45650 48301 51106]  error [-6180 -8612 -2467]  MAE 5753  mean abs % error 10.6
+
+MAE over both series: {'Model without late latent': 5343, 'Model with late latent': 5458, 'Same as 2020': 12284, 'Same growth as 2018-2020': 6014}

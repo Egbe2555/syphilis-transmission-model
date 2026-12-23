@@ -1,0 +1,65 @@
+FIT TO TEXAS 2000-2020 (42 counts)
+version | mean abs % error | tau | R0 lowest to highest
+constant  without late latent | 12.1 | 1.55 | 1.027 to 1.027
+constant  with late latent | 13.4 | 0.00 | 1.041 to 1.041
+beta 3 without late latent | 8.6 | 1.57 | 0.991 to 1.163
+beta 3 with late latent | 9.3 | 0.00 | 0.986 to 1.274
+Main version, R0 by year from 2000: [1.163 1.077 0.996 1.019 1.041 1.064 1.048 1.031 1.014 1.007 0.999 0.991
+ 1.011 1.031 1.051 1.048 1.045 1.042 1.028 1.014 1.   ]
+Primary/secondary % error by year: [  1  21  11   2 -12  -2  -4  -1 -12 -22   5   9 -22  -8  -6   7   6   6
+   4  20   7]
+Early latent % error by year: [  4  -9 -18  -7  -2  17   7  10   3  -2   4  23   9   4   9   1   0 -10
+ -12   1 -20]
+
+FORECAST 2021-2023
+
+Primary/secondary, reported [3865 4655 4562]
+Model, transmission changes (main): [2903 2905 2906]  MAE 1456  mean abs % error 32.9
+Model, constant rates: [3152 3430 3732]  MAE 923  mean abs % error 21.0
+Model, constant, last 3 years: [2890 3089 3302]  MAE 1267  mean abs % error 28.8
+Same count as last year: [2708 2708 2708]  MAE 1653  mean abs % error 37.5
+Same growth: [2797 2889 2985]  MAE 1470  mean abs % error 33.4
+Main, with late latent: [2957 2934 2919]  MAE 1424  mean abs % error 32.2
+Constant, with late latent: [3308 3599 3917]  MAE 753  mean abs % error 17.1
+Range of the main version: [2019 1747 1765] to [5794 6342 7881]
+
+Early latent, reported [7283 8534 8065]
+Model, transmission changes (main): [4383 4399 4404]  MAE 3565  mean abs % error 44.6
+Model, constant rates: [4596 5002 5442]  MAE 2947  mean abs % error 36.9
+Model, constant, last 3 years: [5285 5653 6043]  MAE 2300  mean abs % error 28.8
+Same count as last year: [5411 5411 5411]  MAE 2550  mean abs % error 31.7
+Same growth: [6109 6897 7787]  MAE 1029  mean abs % error 12.9
+Main, with late latent: [4111 4082 4057]  MAE 3877  mean abs % error 48.5
+Constant, with late latent: [4369 4754 5173]  MAE 3195  mean abs % error 40.1
+Range of the main version: [3327 2510 2467] to [5567 7496 9170]
+Held-back counts inside the range: 4 of 6
+
+MEAN ABS % ERROR, 11 EARLIER THREE-YEAR FORECASTS
+Model, transmission changes (main): mean 26.3, worst 52.2
+Model, constant rates: mean 23.1, worst 50.5
+Model, constant, last 3 years: mean 24.6, worst 66.2
+Same count as last year: mean 18.1, worst 26.9
+Same growth: mean 24.5, worst 62.2
+
+                   changes  constant  last 3  same count  same growth
+last fitted year                                                    
+2007                 18.8      15.0    12.7        19.0         17.3
+2008                 40.5      34.3    37.9        12.7         37.8
+2009                 52.2      50.5    66.2        18.3         62.2
+2010                 24.5      46.5    16.3        12.0         19.3
+2011                 46.9      27.6    44.1        20.9         38.7
+2012                 21.1      24.7    19.2        10.1         27.7
+2013                 28.7      13.4     8.9        17.9          7.4
+2014                  7.5       6.8    24.2        23.7         19.6
+2015                 19.7       9.7    13.8        26.9         11.8
+2016                 16.1      12.2    10.4        22.7          8.6
+2017                 12.9      12.9    16.4        14.9         19.7
+
+Shortcut check, largest % difference from the full equations: 0.78
+
+Early latent per primary/secondary case, 2000-2023: [2.96 2.02 1.95 1.63 1.29 1.16 1.23 1.26 1.23 1.18 1.52 1.35 1.09 1.29
+ 1.21 1.47 1.47 1.65 1.67 1.72 2.   1.88 1.83 1.77]
+Main version of the model, 2000-2020: [3.05 1.51 1.45 1.48 1.44 1.38 1.37 1.4  1.45 1.48 1.5  1.53 1.51 1.46
+ 1.41 1.39 1.39 1.4  1.42 1.45 1.49]
+Whole-period ratio 2000-2020: 1.51. Ceiling with a late latent stage: 1.39
+tau in the two late latent fits: 2.1e-09 1.8e-09
