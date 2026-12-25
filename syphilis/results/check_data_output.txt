@@ -1,0 +1,8 @@
+Same: us_national_syphilis_2000_on.csv, 50 rows, against AtlasPlus
+Same: us_national_syphilis_2018_on.csv, 14 rows, against AtlasPlus
+Same: texas_syphilis_2000_on.csv, 48 rows, against AtlasPlus
+Same: us_national_syphilis_1941_2023.csv against Table 1 of the report
+Same: stages and congenital cases add up to the printed total, 27 years
+  Primary and secondary 2000: AtlasPlus 5973, report 5979
+  Primary and secondary 2001: AtlasPlus 6100, report 6103
+Same: us_population_1997_2020.csv, 24 years

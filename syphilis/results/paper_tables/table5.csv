@@ -1,0 +1,5 @@
+method,primary_secondary_MAE,primary_secondary_percent,early_latent_MAE,early_latent_percent
+Model without late latent,6741,12.0,3946,7.2
+Model with late latent,7029,12.5,3887,7.1
+Same growth as 2018-2020,6275,11.2,5753,10.6
+Same as 2020,13608,24.5,10960,20.1

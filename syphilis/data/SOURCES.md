@@ -15,6 +15,8 @@ A year that CDC does not report is left out, never filled in.
 AtlasPlus indicators: 208 (primary and secondary syphilis) and 213 (early non-primary, non-secondary syphilis, called early latent before 2018).
 The AtlasPlus script sends the same request as CDC's own tables page, to https://gis.cdc.gov/api/AtlasPlus/qtOutputData.
 
+The original files behind these tables are in [raw](raw/README.md). `check_data.py` compares each CSV with its original.
+
 ## Automated checks made after download
 - Texas: all 48 counts (2000-2023, both stages) downloaded again from AtlasPlus; all match.
 - National: all 54 counts (1997-2023, both stages) read again from Table 1 of a new copy of the 2023 STI Surveillance Report; all match.
@@ -22,6 +24,7 @@ The AtlasPlus script sends the same request as CDC's own tables page, to https:/
 - Texas: all 48 rates recomputed from cases and denominators, no mismatch.
 - National: 2002-2023 counts are the same in AtlasPlus and the printed report. Primary and secondary cases differ slightly in 2000 (5,973 in AtlasPlus, 5,979 printed) and 2001 (6,100 and 6,103).
 - Printed report: from 1997 the stages plus congenital cases add up to the printed total in all 27 years.
+- 2026-12-25: `check_data.py` run on the CSV files and the originals in `raw`. All match ([output](../results/check_data_output.txt)).
 
 ## Notes
 - 2024 is provisional nationally and not available for states. It is not used in any fit.

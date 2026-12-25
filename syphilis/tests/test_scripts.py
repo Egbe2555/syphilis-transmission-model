@@ -13,7 +13,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUTS = {"step4_fit": "step4", "step5_forecast": "step5", "real_data_checks": "real_data_checks",
            "revision_rolling_test": "revision", "revision_diagnosis": "revision_diagnosis",
-           "long_fit": "long_fit", "texas_fit": "texas_fit"}
+           "long_fit": "long_fit", "texas_fit": "texas_fit", "appendix_check": "appendix_check",
+           "step6_figure": "step6", "long_fit_figure": "long_fit_figure"}
 FIGURES = {"step6_figure": "figure1_fit_and_forecast", "long_fit_figure": "figure2_long_fit", "texas_figure": "figure3_texas",
            "texas_more_figures": "figure4_model figure5_texas_methods figure6_texas_earlier_forecasts"}
 NATIONAL, TEXAS = "us_national_syphilis_1941_2023.csv", "texas_syphilis_2000_on.csv"
@@ -34,7 +35,7 @@ class InTemporaryCopy(unittest.TestCase):
     def setUp(self):
         holder = tempfile.TemporaryDirectory(); self.addCleanup(holder.cleanup)
         self.copy = Path(holder.name) / "syphilis"
-        shutil.copytree(ROOT, self.copy, ignore=shutil.ignore_patterns("__pycache__", "figures"))
+        shutil.copytree(ROOT, self.copy, ignore=shutil.ignore_patterns("__pycache__", "figures", "raw"))
     def run_script(self, name, *arguments):
         return subprocess.run([sys.executable, f"{name}.py", *arguments], cwd=self.copy / "code", capture_output=True,
                               text=True, env={**os.environ, "PYTHONPATH": str(self.copy / "code"), "PYTHONSAFEPATH": ""})
@@ -63,6 +64,12 @@ class Results(InTemporaryCopy):
                 self.assertEqual(run.returncode, 0, run.stderr)
                 for figure in names.split():
                     for kind in ("pdf", "png"): self.assertTrue((self.copy / "figures" / f"{figure}.{kind}").is_file())
+
+    def test_paper_tables_match_the_saved_ones(self):
+        run = self.run_script("paper_tables", "new_tables")
+        self.assertEqual(run.returncode, 0, run.stderr)
+        for i in range(1, 6):
+            self.assertEqual((self.copy / f"code/new_tables/table{i}.csv").read_text(), (ROOT / f"results/paper_tables/table{i}.csv").read_text())
 
 class BadInput(InTemporaryCopy):
     def test_texas_does_not_need_the_national_file(self):
@@ -94,6 +101,9 @@ class BadInput(InTemporaryCopy):
         self.assertStops(self.run_script("texas_fit"), "did not converge", "No result is reported")
 
 class Data(unittest.TestCase):
+    def test_data_files_match_the_originals(self):
+        run = subprocess.run([sys.executable, str(ROOT / "data" / "check_data.py")], capture_output=True, text=True)
+        self.assertEqual(run.returncode, 0, run.stderr)
     def test_rates_match_cases_and_population(self):
         for name in (TEXAS, "us_national_syphilis_2000_on.csv", "us_national_syphilis_2018_on.csv"):
             for w in rows(name):

@@ -1,0 +1,5 @@
+fit | late latent | r per year | R0 = beta/(gamma+tau) | R0 by formula | count ratio in model | ratio by formula
+short fit | without | 0.07715 | 1.022266 | 1.022266 | 1.056373 | 1.056373
+short fit | with | 0.07975 | 1.033643 | 1.033643 | 1.055004 | 1.055004
+long fit | without | 0.08185 | 1.023846 | 1.023846 | 1.080093 | 1.080093
+long fit | with | 0.08185 | 1.035099 | 1.035099 | 1.080094 | 1.080094
